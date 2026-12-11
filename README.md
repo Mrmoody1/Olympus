@@ -56,7 +56,7 @@ See [CHANGELOG.md](CHANGELOG.md) for what's new in each version. Each update is 
 
 ## Help
 
-Email **mythstead.help@pm.me** or message [Mythstead on Patreon](https://www.patreon.com/mythstead). Ideas are welcome too.
+**[HELP.md](HELP.md)** covers troubleshooting, how to report a bug or crash, and known issues. Or email **mythstead.help@pm.me**, or message [Mythstead on Patreon](https://www.patreon.com/mythstead). Ideas are welcome too.
 
 ---
 
