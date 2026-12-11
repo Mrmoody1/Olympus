@@ -2,7 +2,7 @@
 
 **Your own Olympus at home.** Your music, films, photos, passwords and money, on one PC at home and on your phone anywhere. No subscriptions, and your data stays with you.
 
-This page holds Mythstead's description, update log and release notes. The download itself is on [Patreon](https://www.patreon.com/mythstead).
+This page holds Mythstead's description, update log and release notes. **[Why Mythstead exists](WHY-MYTHSTEAD.md)** tells the story behind it and who it's for. The download itself is on [Patreon](https://www.patreon.com/mythstead).
 
 **£28, one time.** Every 1.x update (1.0.1, 1.1, 1.2…) is free for everyone who has bought it, and support has no end date.
 
