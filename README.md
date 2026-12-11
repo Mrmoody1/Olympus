@@ -2,7 +2,11 @@
 
 **Your own Olympus at home.** Your music, films, photos, passwords and money, on one PC at home and on your phone anywhere. No subscriptions, and your data stays with you.
 
-This page holds Mythstead's description, update log and release notes. **[Why Mythstead exists](WHY-MYTHSTEAD.md)** tells the story behind it and who it's for, and **[Under the hood](UNDER-THE-HOOD.md)** explains how it's put together. The download itself is on [Patreon](https://www.patreon.com/mythstead).
+This page holds Mythstead's description, update log and release notes. **[Why Mythstead exists](WHY-MYTHSTEAD.md)** tells the story behind it and who it's for, and **[Under the hood](UNDER-THE-HOOD.md)** explains how it's put together.
+
+![Olympus home screen](images/home.jpg)
+
+**More:** [Screenshots](SCREENSHOTS.md) · [FAQ](FAQ.md) · [Roadmap](ROADMAP.md) · [Help](HELP.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) The download itself is on [Patreon](https://www.patreon.com/mythstead).
 
 **£28, one time.** Every 1.x update (1.0.1, 1.1, 1.2…) is free for everyone who has bought it, and support has no end date.
 
@@ -60,4 +64,4 @@ See [CHANGELOG.md](CHANGELOG.md) for what's new in each version. Each update is 
 
 ---
 
-Mythstead is a paid product, licensed for personal use. This repository holds no code.
+Mythstead is a paid product, licensed for personal use. This repository holds no code. See [LICENSE.md](LICENSE.md).
