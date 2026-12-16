@@ -151,6 +151,7 @@ Problems we know about and are working on. Check here before reporting.
 | Setup's memory warning is cautious on 4 GB PCs | Small PCs | It's a warning only. Leave out voice control and investments, and add them later if the PC copes | Planned for 1.1 |
 | The firewall is off by default on Linux Mint, so the self-test warns | Linux Mint | Talos gives a safe command to turn it on that keeps your home devices working | Planned for 1.1 |
 | Windows 10 hasn't been tested | Windows 10 | Windows 11 is recommended. If you try Windows 10, please send a report | Testing planned |
+| Olympus won't open while another VPN is on (Proton VPN, NordVPN and others). Tailscale may say "DNS unavailable" | Any PC or phone running a second VPN | Turn the other VPN off, or use its split tunneling to leave out the Tailscale app and the addresses `100.64.0.0/10` | Not a Mythstead fault |
 
 ---
 
