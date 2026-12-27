@@ -2,6 +2,12 @@
 
 Every 1.x update is free for everyone who has bought Mythstead.
 
+## 1.0.1 (December 2026): security update
+
+- **Home Assistant** updated to 2026.12.3, which fixes a serious security issue in the version 1.0.0 shipped with. The new version is pinned, so every install gets exactly the one that was tested.
+- **Chrysos:** the balance reminder now uses your own account names.
+- The licence and README in the download now say what's true today: £28 once, and every 1.x update free.
+
 ## 1.0.0 (December 2026): the first release
 
 Everything here is in the first download.
