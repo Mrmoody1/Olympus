@@ -52,7 +52,7 @@ A small mini PC left on all day is the best home for it, and Mythstead guides yo
 
 ## What leaves your PC
 
-Your music, films, photos, passwords, money and documents stay on your PC. Only these go online: Tailscale (so your phone can reach the PC), app downloads from their official sources, and a daily check for new Mythstead versions that sends nothing about you. Song lyrics, album covers, online song naming, speed tests and cloud backups are all off until you turn them on.
+Your music, films, photos, passwords, money and documents stay on your PC. Only these go online: Tailscale (so your phone can reach the PC), app downloads and update checks from their official sources, Aegis's ad-blocking lists, and a daily check for new Mythstead versions that sends nothing about you. Song lyrics, album covers, online song naming, speed tests and cloud backups are all off until you turn them on.
 
 ## Updates
 

@@ -4,7 +4,17 @@ Every 1.x update is free for everyone who has bought Mythstead.
 
 ## 1.0.1 (December 2026): security update
 
-- **Home Assistant** updated to 2026.12.3, which fixes a serious security issue in the version 1.0.0 shipped with. The new version is pinned, so every install gets exactly the one that was tested.
+**Security**
+- **Home Assistant** updated to 2026.12.3, which fixes a serious security issue in the version 1.0.0 shipped with.
+- **Vaultwarden** (the password server behind Cerberus) updated to 1.38.0, with its latest security fixes.
+- Account balances shown in Olympus now need you to be signed in.
+
+**Updates and backups**
+- Updating Mythstead now moves the container apps to the exact versions tested with it.
+- Olympus warns you if no backup has been made yet.
+- Backups now work on ARM computers too.
+
+**Other**
 - **Chrysos:** the balance reminder now uses your own account names.
 - The licence and README in the download now say what's true today: £28 once, and every 1.x update free.
 

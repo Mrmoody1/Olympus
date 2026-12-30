@@ -7,8 +7,9 @@ Your music, films, photos, passwords, budget, bank statements, letters, document
 
 ## What goes online
 - **Tailscale:** your devices connect to your PC through Tailscale, using your own free Tailscale account. The connection is encrypted between your own devices; Tailscale's service only helps them find each other. Tailscale's own privacy policy applies to your account with them.
-- **App downloads:** when you install or update, apps are downloaded from their official sources.
-- **A daily version check:** Olympus downloads one small public file to see if a new version of Mythstead is out. Nothing about you or your PC is sent with it.
+- **App downloads and update checks:** when you install or update, apps are downloaded from their official sources, and Olympus checks those sources overnight for new app versions.
+- **A daily version check:** Olympus downloads one small public file from GitHub to see if a new version of Mythstead is out. Nothing about you or your PC is sent with it, though, as with any website, GitHub can see that a request came from your internet connection.
+- **Ad-blocking lists:** if you use Aegis, it downloads updated lists of ad and tracker addresses.
 
 ## Only if you turn them on
 All of these are off until you switch them on:

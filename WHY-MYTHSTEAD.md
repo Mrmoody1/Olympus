@@ -47,7 +47,7 @@ Mythstead was built by one person, out of frustration at how hard all this was t
 
 Each one was tested from a fresh install through to backups, restores, updates, uninstalls and moving to a new PC, until every step finished with a clean self-test.
 
-Where proven open-source software already does the heavy lifting well, Mythstead uses it, set up and wired together for you. Around that, the home screen, the music and film apps, the budget app, the document reader, voice control, the installer, backups and self-test are Mythstead's own.
+Where proven open-source software already does the heavy lifting well, Mythstead uses it, set up and wired together for you: Navidrome under the music app, Jellyfin under the films, Vaultwarden under the passwords and others, all listed in [Under the hood](UNDER-THE-HOOD.md#standing-on-good-shoulders). Around that, the home screen, the music and film apps you use, the budget app, the document reader, voice control, the installer, backups and self-test are Mythstead's own.
 
 ## The names
 

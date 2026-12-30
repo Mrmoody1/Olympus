@@ -17,6 +17,12 @@
 
 **Is it open source?** Not yet. The plan is to open-source it eventually.
 
+**Is it safe to run?** The download is plain, readable scripts and web pages (Bash, Python, HTML and JavaScript). Nothing is compiled or hidden, so you, or someone you trust, can read exactly what it does before running it. The outside programs it uses come from their official sources, and are listed in [Under the hood](UNDER-THE-HOOD.md#standing-on-good-shoulders).
+
+**How do I know my download hasn't been changed?** Each download on Patreon comes with a checksum. On Linux, run `sha256sum` on the zip; on Windows, run `Get-FileHash` in PowerShell. The result should match the one in the Shop post exactly.
+
+**Why does Windows say "Windows protected your PC"?** Mythstead isn't signed with a paid code-signing certificate yet, so Windows doesn't recognise it. Click **More info**, then **Run anyway**. Check the checksum first if you'd like to be sure.
+
 ## Will it work for me?
 **Do I need to be technical?** No. If you can unzip a file and answer a few questions, you can run it. Setup does the rest.
 
@@ -24,7 +30,7 @@
 
 **Mac?** Not supported.
 
-**Raspberry Pi?** It should work on a Raspberry Pi 4 or 5 with Raspberry Pi OS (64-bit), but it hasn't been tested yet. If you try it, please send a report.
+**Raspberry Pi?** Not tested yet. Raspberry Pis and other ARM computers haven't been tested, so they may not work. Testing them is on the [roadmap](ROADMAP.md).
 
 **Windows 10?** Not tested yet. Windows 11 is recommended.
 

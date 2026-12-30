@@ -80,7 +80,28 @@ So adding an app later is the same as adding it during setup. The installer runs
 
 ## Standing on good shoulders
 
-Where a proven open-source project already does a job well (streaming video, photo backup, password vaults, file sync, smart home, ad blocking), Mythstead installs it from its official source and wires it in, instead of reinventing it. Mythstead's own apps sit on top. The full list, with licences, comes with the download.
+Where a proven open-source project already does a job well, Mythstead installs it from its official source on your PC and wires it in, instead of reinventing it. These projects aren't part of Mythstead and aren't sold with it; each stays under its own licence.
+
+| What you see | What does the heavy lifting underneath |
+|---|---|
+| Apollo (music) | [Navidrome](https://www.navidrome.org) |
+| Phantasos (films and shows) | [Jellyfin](https://jellyfin.org) |
+| Cerberus (passwords) | [Vaultwarden](https://github.com/dani-garcia/vaultwarden), which works with the free Bitwarden apps |
+| Mnemosyne (photos) | [Immich](https://immich.app) |
+| Clio (audiobooks, e-books, podcasts) | [Audiobookshelf](https://www.audiobookshelf.org) |
+| Hermes (your own Drive) | [Nextcloud](https://nextcloud.com), for syncing and share links |
+| Hestia (smart home) | [Home Assistant](https://www.home-assistant.io) |
+| Aegis (ad blocking) | [AdGuard Home](https://adguard.com/adguard-home/overview.html) |
+| Kronos (backups) | [restic](https://restic.net) and [rclone](https://rclone.org) |
+| Chrysos investments | [Ghostfolio](https://ghostfol.io) |
+| Phone alerts | [ntfy](https://ntfy.sh) |
+| Reaching your PC from anywhere | [Tailscale](https://tailscale.com) |
+
+The full list, with every licence, comes with the download.
+
+**What Mythstead adds on top** is the part that makes it usable without technical knowledge: the installer, the Olympus home screen, the apps' own pages you use on your phone and PC, music and film filing (Lyra), the budget app, document reading, voice control, the backup manager, the health, network and security checks, the self-test, updates and rollback, and moving to a new PC.
+
+**Where it's heading.** Where an outside part makes things harder than they need to be, Mythstead replaces it with its own. Chrysos replaced a separate budgeting app, Athena replaced a separate document manager, and Lyra names your music on your PC instead of relying on an online service. The aim is fewer moving parts, more of it built for this one job, and every outside program on a version tested with Mythstead.
 
 ## Tested on
 
