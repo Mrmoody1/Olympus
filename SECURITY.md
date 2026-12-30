@@ -10,7 +10,7 @@ You'll get a reply within a few days. Once a fix is ready, it goes out as a free
 
 ## How Mythstead is kept secure
 - **Nothing is open to the internet.** Your devices reach the PC over a private, encrypted network between your own devices. There's no port forwarding and no public address.
-- **Tested versions only.** The programs Mythstead installs are pinned to the exact versions that were tested, and security updates go out as free Mythstead updates.
+- **Tested versions, with one exception.** Setup installs the exact versions that were tested. The apps that run in their own containers (passwords, photos, money, Drive, smart home and the others) stay pinned to those tested versions, and Mythstead updates move them on. Four programs update themselves to their own newest release when you press **Update all** in Olympus: Jellyfin (films), Navidrome (music), Tailscale and AdGuard Home (ad blocking). Nothing installs until you press the button. Security fixes for Mythstead itself go out as free updates.
 - **A security check every 6 hours.** Talos looks at what's listening on the network and how the PC is set up, and explains anything unusual. It never changes anything by itself.
 - **Encrypted backups.** Kronos encrypts every backup on your PC before it goes to a drive or a cloud.
 - **One sign-in, and passwords stay yours.** Mythstead never sends your passwords anywhere, and support never asks for them.

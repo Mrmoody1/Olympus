@@ -62,7 +62,7 @@ So adding an app later is the same as adding it during setup. The installer runs
 
 - **Each app stands alone.** Apps talk to each other over simple web requests, never by reaching into each other's files. One app failing never takes another down.
 - **Your data lives in one place.** Media, app data and settings each have one clear home, so backups, moves and uninstalls know exactly what to touch, and never touch your media.
-- **Exact, tested versions.** Outside programs are pinned to the exact build that was tested. Nothing silently changes under you overnight.
+- **Tested versions.** Setup installs the exact build of each outside program that was tested. The container apps stay pinned to those versions until a Mythstead update moves them on. Jellyfin, Navidrome, Tailscale and AdGuard Home update to their own newest release when you press **Update all**. Nothing changes until you press it.
 - **Run it again safely.** The installer can run as many times as you like. It picks up where it left off, and keeps your settings and data.
 - **Updates can be undone.** Each update keeps the previous version, and one command puts it back.
 - **Offline first.** Music naming, voice recognition, voice replies and document reading all run on your own PC. Anything online is opt-in.
